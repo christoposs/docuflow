@@ -1,0 +1,6 @@
+pdfplumber
+openpyxl
+fastapi
+uvicorn
+python-multipart
+pillow<11.0
